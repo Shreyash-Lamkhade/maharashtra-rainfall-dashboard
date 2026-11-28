@@ -18,6 +18,7 @@ PAGES = [
     "📈 Regression Analysis",
     "🔗 Association Mining",
     "🌲 Decision Tree (ID3/C4.5/CART)",
+    "🏛️ Data Warehouse & OLAP",
 ]
 page = st.sidebar.radio("Navigate to", PAGES)
 
@@ -33,11 +34,12 @@ st.sidebar.info(
 import importlib.util, os
 
 PAGE_FILES = {
-    "🏠 Home":                        "pages/home.py",
-    "🧹 Data Preprocessing":          "pages/preprocessing.py",
-    "📈 Regression Analysis":         "pages/regression.py",
-    "🔗 Association Mining":           "pages/association.py",
-    "🌲 Decision Tree (ID3/C4.5/CART)":"pages/decision_tree.py",
+    "🏠 Home":                         "pages/home.py",
+    "🧹 Data Preprocessing":           "pages/preprocessing.py",
+    "📈 Regression Analysis":          "pages/regression.py",
+    "🔗 Association Mining":            "pages/association.py",
+    "🌲 Decision Tree (ID3/C4.5/CART)": "pages/decision_tree.py",
+    "🏛️ Data Warehouse & OLAP":        "pages/data_warehouse.py",
 }
 
 page_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), PAGE_FILES[page])
